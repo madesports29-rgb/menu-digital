@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Restaurante 19/29 - Menú</title>
+<style>
+  body {
+    font-family: 'Playfair Display', serif;
+    background-color: #f8f2e7;
+    color: #2c2c2c;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+  }
+  header {
+    text-align: center;
+    padding: 80px 20px;
+    background: url('maiz_pattern.png') center/cover no-repeat;
+    animation: fadeIn 2s ease-in-out;
+  }
+  header img {
+    width: 120px;
+    opacity: 0;
+    animation: fadeIn 3s ease forwards;
+  }
+  header h1 {
+    font-size: 2rem;
+    margin-top: 20px;
+    letter-spacing: 1px;
+  }
+  header p {
+    font-size: 1rem;
+    font-style: italic;
+    color: #6b5e45;
+  }
+  section {
+    padding: 20px;
+    animation: slideUp 1s ease forwards;
+  }
+  h2 {
+    text-align: center;
+    margin-top: 40px;
+    border-bottom: 1px solid #c1b79a;
+    display: inline-block;
+    padding-bottom: 5px;
+  }
+  .platillo {
+    margin: 20px 0;
+    padding: 15px;
+    border-bottom: 1px dashed #cbbf9c;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+  }
+  .platillo:hover {
+    background-color: #f2eadb;
+    transform: translateY(-3px);
+  }
+  .nombre-precio {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: bold;
+  }
+  .descripcion {
+    font-size: 0.9rem;
+    color: #4a4a4a;
+    margin-top: 5px;
+  }
+  footer {
+    text-align: center;
+    padding: 30px 10px;
+    font-size: 0.9rem;
+    color: #7b6e56;
+  }
+  @keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+  }
+  @keyframes slideUp {
+    from {opacity: 0; transform: translateY(30px);}
+    to {opacity: 1; transform: translateY(0);}
+  }
+</style>
+</head>
+<body>
+<header>
+  <img src="Logo_Tienda_Ecologica_Minimalista_Beige_2.png" alt="Logo Restaurante 19/29">
+  <h1>Bienvenidos a Restaurante 19/29</h1>
+  <p>Sabores del maíz mexicano</p>
+</header>
+
+<section id="entradas">
+  <h2>Entradas</h2>
+  <div class="platillo"><div class="nombre-precio"><span>Sopa de tortilla</span><span>75</span></div><div class="descripcion">Tiras crujientes de tortilla de maíz con caldo de jitomate, ajo, cebolla, chile pasilla, crema y aguacate.</div></div>
+  <div class="platillo"><div class="nombre-precio"><span>Tamalitos de elote con crema de chile poblano</span><span>80</span></div><div class="descripcion">Masa de maíz con granos de elote fresco y salsa cremosa de chile poblano.</div></div>
+  <div class="platillo"><div class="nombre-precio"><span>Sopes de maíz con carne de cerdo en salsa verde</span><span>85</span></div><div class="descripcion">Base de masa de maíz con carne de cerdo deshebrada en salsa verde de tomatillo.</div></div>
+  <div class="platillo"><div class="nombre-precio"><span>Esquites con mayonesa de chipotle</span><span>70</span></div><div class="descripcion">Granos de elote cocidos con epazote, mayonesa con chipotle, queso fresco y chile en polvo.</div></div>
+</section>
+
+<section id="platos-fuertes">
+  <h2>Platos Fuertes</h2>
+  <div class="platillo"><div class="nombre-precio"><span>Tacos dorados de pollo con salsa de maíz</span><span>130</span></div><div class="descripcion">Tortillas de maíz fritas rellenas de pollo deshebrado, bañadas en salsa cremosa de maíz.</div></div>
+  <div class="platillo"><div class="nombre-precio"><span>Enchiladas de mole con tortillas de maíz azul</span><span>140</span></div><div class="descripcion">Tortillas rellenas bañadas en mole rojo con chile ancho y especias.</div></div>
+  <div class="platillo"><div class="nombre-precio"><span>Pozole rojo de maíz cacahuazintle</span><span>135</span></div><div class="descripcion">Maíz cacahuazintle con carne de cerdo, chile guajillo, ajo y cebolla.</div></div>
+  <div class="platillo"><div class="nombre-precio"><span>Chiles rellenos de picadillo y maíz</span><span>145</span></div><div class="descripcion">Chiles poblanos rellenos de picadillo de carne, maíz y jitomate, bañados en salsa de tomate.</div></div>
+  <div class="platillo"><div class="nombre-precio"><span>Pollo en salsa de elote y chile poblano</span><span>150</span></div><div class="descripcion">Pollo cocido en salsa cremosa de elote fresco y chile poblano asado.</div></div>
+</section>
+
+<section id="postres">
+  <h2>Postres</h2>
+  <div class="platillo"><div class="nombre-precio"><span>Atole de elote</span><span>55</span></div><div class="descripcion">Bebida caliente elaborada con maíz tierno molido, leche y azúcar.</div></div>
+  <div class="platillo"><div class="nombre-precio"><span>Nieve de maíz</span><span>65</span></div><div class="descripcion">Nieve artesanal con sabor natural a maíz, cremosa y refrescante.</div></div>
+  <div class="platillo"><div class="nombre-precio"><span>Pan de elote</span><span>60</span></div><div class="descripcion">Pan dulce elaborado con granos frescos de elote, suave y esponjoso.</div></div>
+  <div class="platillo"><div class="nombre-precio"><span>Paletas de maíz con chile y limón</span><span>45</span></div><div class="descripcion">Paletas heladas con base de maíz natural, toque picante de chile y frescura de limón.</div></div>
+</section>
+
+<footer>
+  Sabores del maíz mexicano · Restaurante 19/29
+</footer>
+</body>
+</html>
